@@ -1,0 +1,17 @@
+{
+  "dataset": "synthetic smoke cases",
+  "character_vector_baseline": {
+    "cases": 12,
+    "recall_at_1": 1.0,
+    "recall_at_3": 1.0,
+    "mrr": 1.0,
+    "mean_ms": 3.27
+  },
+  "hybrid": {
+    "cases": 12,
+    "recall_at_1": 1.0,
+    "recall_at_3": 1.0,
+    "mrr": 1.0,
+    "mean_ms": 3.12
+  }
+}
